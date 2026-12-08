@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Graal Era Auto Digger</string>
+    <string name="accessibility_description">Allows the app to perform repeated taps at a selected screen position when started by the user.</string>
+</resources>
